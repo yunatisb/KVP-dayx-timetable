@@ -29,14 +29,14 @@
   badge.setAttribute("aria-live", "polite");
   badge.style.cssText = [
     "position:fixed",
-    "right:10px",
-    "bottom:10px",
+    "left:12px",
+    "bottom:12px",
     "z-index:9999",
     "padding:4px 8px",
     "border-radius:999px",
-    "background:rgba(255,255,255,0.88)",
-    "color:#4b5563",
-    "font:12px/1.3 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif",
+    "background:rgba(255,255,255,0.96)",
+    "color:#1f2937",
+    "font:13px/1.3 -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif",
     "box-shadow:0 1px 4px rgba(0,0,0,0.12)",
     "pointer-events:none"
   ].join(";");
